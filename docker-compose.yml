@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mcp-boilerplate
+    stdin_open: true
+    tty: true
+    # Optional: Mount volumes for development
+    # volumes:
+    #   - ./server.py:/app/server.py
+    # Optional: Environment variables
+    # environment:
+    #   - PYTHONUNBUFFERED=1
+    #   - MCP_SERVER_NAME=Example MCP Server
+    # Optional: Resource limits
+    # deploy:
+    #   resources:
+    #     limits:
+    #       cpus: '0.50'
+    #       memory: 512M
+    #     reservations:
+    #       cpus: '0.25'
+    #       memory: 256M
+    # Optional: Restart policy
+    # restart: unless-stopped
+

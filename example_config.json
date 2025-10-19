@@ -1,0 +1,15 @@
+{
+    "mcpServers": {
+        "example-mcp-server": {
+            "command": "uv",
+            "args": [
+                "run",
+                "server.py"
+            ],
+            "cwd": "/path/to/mcp-boilerplate",
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        }
+    }
+}
